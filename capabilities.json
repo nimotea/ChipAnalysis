@@ -1,0 +1,139 @@
+{
+  "dataBinding": {
+    "dataRoles": [
+      {
+        "name": "die_x",
+        "displayName": "Die X (Column)",
+        "kind": "grouping",
+        "displayNameKey": "Visual_Die_X"
+      },
+      {
+        "name": "die_y",
+        "displayName": "Die Y (Row)",
+        "kind": "grouping",
+        "displayNameKey": "Visual_Die_Y"
+      },
+      {
+        "name": "value",
+        "displayName": "Value",
+        "kind": "value",
+        "displayNameKey": "Visual_Value"
+      }
+    ],
+    "dataViewMappings": [
+      {
+        "plain": {
+          "required": [
+            {
+              "die_x": {
+                "min": 1
+              },
+              "die_y": {
+                "min": 1
+              },
+              "value": {
+                "min": 1
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "conditions": [
+      {
+        "die_x": {
+          "max": 1
+        },
+        "die_y": {
+          "max": 1
+        },
+        "value": {
+          "max": 1
+        }
+      }
+    ]
+  },
+  "options": {
+    "visual": [
+      {
+        "name": "presentation",
+        "displayName": "Presentation",
+        "properties": [
+          {
+            "name": "dieShape",
+            "displayName": "Die Shape",
+            "type": "Enum",
+            "defaultValue": "circle",
+            "items": [
+              {
+                "value": "circle",
+                "displayName": "Circle"
+              },
+              {
+                "value": "rectangle",
+                "displayName": "Rectangle"
+              }
+            ]
+          },
+          {
+            "name": "dieSize",
+            "displayName": "Die Fill Ratio",
+            "type": "Number",
+            "defaultValue": 0.85,
+            "description": "Ratio of die size to grid spacing (0.1 - 1.0)"
+          },
+          {
+            "name": "backgroundColor",
+            "displayName": "Background Color",
+            "type": "Color",
+            "defaultValue": "#101020"
+          },
+          {
+            "name": "showGrid",
+            "displayName": "Show Grid Lines",
+            "type": "Boolean",
+            "defaultValue": true
+          },
+          {
+            "name": "gridColor",
+            "displayName": "Grid Color",
+            "type": "Color",
+            "defaultValue": "#303040"
+          },
+          {
+            "name": "showOutline",
+            "displayName": "Show Wafer Outline",
+            "type": "Boolean",
+            "defaultValue": true
+          },
+          {
+            "name": "outlineColor",
+            "displayName": "Wafer Outline Color",
+            "type": "Color",
+            "defaultValue": "#404050"
+          },
+          {
+            "name": "colorLow",
+            "displayName": "Color (Low Value)",
+            "type": "Color",
+            "defaultValue": "#00FF99"
+          },
+          {
+            "name": "colorMid",
+            "displayName": "Color (Mid Value)",
+            "type": "Color",
+            "defaultValue": "#FFFF00"
+          },
+          {
+            "name": "colorHigh",
+            "displayName": "Color (High Value)",
+            "type": "Color",
+            "defaultValue": "#FF3366"
+          }
+        ]
+      }
+    ]
+  },
+  "actions": [],
+  "analysis": []
+}

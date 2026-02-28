@@ -1,0 +1,16 @@
+{
+  "id": "0282f0a0-dfd1-11f0-8fd3-63d265fc1c9b",
+  "name": "chipanalysis",
+  "displayName": "Wafer Map",
+  "displayNameKey": "Visual_DisplayName",
+  "icon": "assets/icon.png",
+  "description": "",
+  "externalJs": [],
+  "externalCss": [],
+  "dependencies": [],
+  "assets": {
+    "images": {}
+  },
+  "configuration": {},
+  "cliVersion": "6.1.8"
+}
